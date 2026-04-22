@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "name": "Mi Personaje",
-  "assetPath": "characters/miPersonaje",
+  "name": "kevSa",
+  "assetPath": "PsychEngine/mods/pussy/images/characters/KevSa.png",
   "startingAnimation": "idle",
   "singTime": 8,
   "danceEvery": 1,
@@ -16,7 +16,7 @@
     { "name": "singRIGHT","prefix": "BF NOTE RIGHT0","frameRate": 24, "looped": false, "offsets": [-38, -7] }
   ],
   "healthIcon": {
-    "id": "miPersonaje",
+    "id": "KevSa",
     "scale": 1.0
   }
 }
