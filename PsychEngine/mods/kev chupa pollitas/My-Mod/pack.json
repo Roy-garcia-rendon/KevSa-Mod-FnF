@@ -1,12 +1,25 @@
 {
-	"name": "kev toca chilitos",
+	"name": "kev chupa pollitas",
 	"description": "AY kev que rico toca mi yupi",
-	"restart":false,
+	"restart": false,
 	"runsGlobally": false,
-	"color": [170, 0, 255],
+	"color": [
+		170,
+		0,
+		255
+	],
 	"discordRPC": "863222024192262205",
-	"iconFramerate": 10
+	"iconFramerate": 10,
+	"contributors": [
+		{
+			"name": "WtfRoy"
+		}
+	],
+	"dependencies": {},
+	"optionalDependencies": {
+		"modB": "1.3.2"
+	},
+	"api_version": "0.8.4",
+	"mod_version": "1.0.0",
+	"license": "Apache-2.0"
 }
-
-
-

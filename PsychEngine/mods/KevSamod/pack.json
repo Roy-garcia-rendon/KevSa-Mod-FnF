@@ -1,9 +1,0 @@
-{
-	"name": "kev toca chilitos",
-	"description": "AY kev que rico toca mi yupi",
-	"restart":false,
-	"runsGlobally": false,
-	"color": [170, 0, 255],
-	"discordRPC": "863222024192262205",
-	"iconFramerate": 10
-}
